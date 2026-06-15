@@ -1,0 +1,4 @@
+.zig-cache
+bin
+zig-out/lib
+.DS_Store
